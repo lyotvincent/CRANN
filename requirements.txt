@@ -1,0 +1,18 @@
+# Core scientific stack (export / preprocess)
+anndata>=0.10.0
+scanpy>=1.10.0
+numpy>=1.24.0
+pandas>=2.0.0
+pyarrow>=14.0.0
+h5py>=3.8.0
+scipy>=1.10.0
+scikit-learn>=1.4.0
+threadpoolctl>=3.1.0
+
+# Web API
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+
+# ANN (local package + Union extras)
+./vendor/wip[union]

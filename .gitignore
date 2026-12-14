@@ -1,0 +1,33 @@
+# 数据集、模型和索引
+/data/
+*.h5ad
+*.npy
+*.npz
+*.parquet
+*.sqlite3*
+/frontend/public/assets/*.csv
+/frontend/public/assets/*.csv.gz
+/frontend/public/assets/umap-preview-*.webp
+
+# 依赖安装目录、构建产物和缓存
+node_modules/
+dist/
+build/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# 服务器配置、迁移记录和归档
+.env
+.env.*
+*.log
+*.tar.gz
+/migration-*
+/MIGRATION_PAUSED.previous.json
+/MANIFEST.sha256
+/reference-files.json
+/requirements.deployed.txt
+/SERVER_DEPLOYMENT.md
+/AGENTS.md
+
